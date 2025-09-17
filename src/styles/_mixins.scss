@@ -1,0 +1,7 @@
+@mixin respond($bp) {
+  @if $bp == md {
+    @media (max-width: 768px) {
+      @content;
+    }
+  }
+}
