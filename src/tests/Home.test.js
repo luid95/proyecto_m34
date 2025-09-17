@@ -13,5 +13,6 @@ test("Home renderiza título", () => {
     </Provider>
   );
 
+  // Ajustar el texto al real
   expect(screen.getByText(/Bienvenido a la App/i)).toBeInTheDocument();
 });
